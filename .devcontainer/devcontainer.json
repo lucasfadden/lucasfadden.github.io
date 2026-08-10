@@ -1,0 +1,12 @@
+{
+    "name": "ACADEMIC PAGES",
+    "dockerComposeFile": "../docker-compose.yaml",
+    "service": "jekyll-site",
+    "remoteEnv": {
+        "VSCODE_SERVER_DIR": "/home/vscode/.vscode-server"
+    },
+      // "runArgs": ["--cap-add=SYS_PTRACE"]
+    "workspaceFolder": "/usr/src/app",
+    "remoteUser": "vscode",
+    "forwardPorts": [4000] // Add port forwarding
+}

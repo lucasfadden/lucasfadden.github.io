@@ -1,0 +1,1 @@
+This folder contains a academic article in progress. I need help to finish it to a high standard.
