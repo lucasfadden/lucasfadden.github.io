@@ -6,7 +6,7 @@ permalink: /publication/2025-understanding
 excerpt: ''
 date: 2025-04-26
 venue: 'Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems'
-paperurl: 'http://academicpages.github.io/files/understanding.pdf'
+paperurl: '/files/2025-understanding.pdf'
 #bibtexurl: 'http://academicpages.github.io/files/bibtex1.bib'
 citation: 'LJA Fadden, N Ajmeri, R Chitchyan (2025). &quot;Understanding the Gap Between User Expectations and Technology Performance: Case of Heat Pumps&quot; <i>Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems</i>.'
 ---

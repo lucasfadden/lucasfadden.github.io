@@ -9,34 +9,22 @@
 
 main:
 
-  - #title: "Blog"
-    #url: /blog/
-
-
   - title: "Publications"
     url: /publications/
-
-  - title: "CV"
-    url: /cv/
 
   - title: "Projects"
     url: /projects/
 
+  - title: "CV"
+    url: /cv/
 
-  - #title: "Music"
-    #url: /music/    
-    
-  - #title: "Art"
-    #url: /art/
-        
-  #- title: "Blog Posts"
-  #  url: /year-archive/
-    
-  #- title: "CV"
-  #  url: /cv/
-    
-  # - title: "CV"
-  #   url: /cv-json/
-    
-  - #title: "Guide"
-    #url: /markdown/
+  - title: "Blog"
+    url: /year-archive/
+
+  # Optional sections — uncomment to add to the header once you have content:
+  # - title: "Talks"
+  #   url: /talks/
+  # - title: "Music"
+  #   url: /music/
+  # - title: "Art"
+  #   url: /art/

@@ -9,56 +9,59 @@ redirect_from:
 
 {% include base_path %}
 
+<!-- Optional: upload a PDF to files/cv.pdf and uncomment the line below.
+[Download a PDF version of my CV]({{ base_path }}/files/cv.pdf){: .btn .btn--primary}
+-->
+
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D. in Chemical Engineering, University of Birmingham, *expected 20XX* <!-- TODO: expected completion year -->
+  * Research: decarbonisation of residential heating through the transition to heat pump technology
+  * Supervisors: Dr Neha Mehta & Professor Jonathan Radcliffe
+* M.Sc. by Research (MScR) in Computer Science, University of Bristol, 20XX <!-- TODO: award year -->
+  * Focus: sustainable computing and software engineering practices
+  * Supervisors: Professor Ruzanna Chitchyan & Dr Nirav Ajmeri
+* B.Sc. in [Subject], [University], 20XX <!-- TODO: fill in or delete this line -->
 
-Work experience
+Research interests
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Decarbonisation of residential heating
+* Heat pump technology and performance
+* Life cycle assessment and environmental impact
+* Sustainable computing and software engineering
+* Human factors in low-carbon technology adoption
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
+
+Talks and conference presentations
 ======
   <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
+    {% include archive-single-talk-cv.html %}
   {% endfor %}</ul>
-  
+
+Skills
+======
+* Mixed-methods research (questionnaires, semi-structured interviews, audits)
+* Systematic literature review (PRISMA)
+* Life cycle assessment (LCA)
+* [Add technical / software skills] <!-- TODO -->
+
+<!-- Uncomment and fill in the sections below as they apply to you.
+
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
+* 20XX: Teaching Assistant, [Module name], [University]
+
+Awards and funding
 ======
-* Currently signed in to 43 different slack teams
+* 20XX: [Award / scholarship / grant]
+
+-->
+
+Service and outreach
+======
+* [Reviewing, committee membership, outreach, etc.] <!-- TODO -->
